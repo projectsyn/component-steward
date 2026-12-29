@@ -15,7 +15,7 @@ parameters:
     images:
       steward:
         image: docker.io/projectsyn/steward
-        tag: 'v0.15.0@sha256:6c5a84c96429abcd8143eb09d05b8c78fabeb676698d934de77a44ade649e1f7'
+        tag: 'v0.15.1@sha256:89ab0fdcc364fae9f7a1e151bf73cb993dcb91316fb63278eee1dd50119dc4bd'
       argocd:
         image: quay.io/argoproj/argocd
         tag: 'v3.1.16@sha256:6904027de677799c961179cf3a199ea99176683b3d988f068c8fa6720ef74805'
