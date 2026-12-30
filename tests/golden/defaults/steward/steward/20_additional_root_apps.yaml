@@ -3,7 +3,6 @@ data:
   teams: '[]'
 kind: ConfigMap
 metadata:
-  annotations: {}
   labels:
     app.kubernetes.io/managed-by: syn
     app.kubernetes.io/name: steward
