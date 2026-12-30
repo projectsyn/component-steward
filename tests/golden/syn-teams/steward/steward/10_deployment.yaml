@@ -1,7 +1,6 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  annotations: {}
   labels:
     app.kubernetes.io/managed-by: syn
     app.kubernetes.io/name: steward
@@ -22,7 +21,6 @@ spec:
     type: RollingUpdate
   template:
     metadata:
-      annotations: {}
       labels:
         app.kubernetes.io/managed-by: syn
         app.kubernetes.io/name: steward

@@ -1,7 +1,7 @@
 // main template for steward
+local kube = import 'kube-ssa-compat.libsonnet';
 local com = import 'lib/commodore.libjsonnet';
 local kap = import 'lib/kapitan.libjsonnet';
-local kube = import 'lib/kube.libjsonnet';
 local syn_teams = import 'syn/syn-teams.libsonnet';
 
 local inv = kap.inventory();
@@ -51,6 +51,9 @@ local deployment = kube.Deployment('steward') {
   },
   spec+: {
     template+: {
+      metadata+: {
+        annotations:: {},
+      },
       spec+: {
         containers_+: {
           steward: kube.Container('steward') {
