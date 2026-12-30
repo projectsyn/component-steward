@@ -46,7 +46,7 @@ spec:
                 secretKeyRef:
                   key: token
                   name: steward
-          image: docker.io/projectsyn/steward:v0.15.1@sha256:89ab0fdcc364fae9f7a1e151bf73cb993dcb91316fb63278eee1dd50119dc4bd
+          image: docker.io/projectsyn/steward:v0.16.0@sha256:97577a70bbece26940f7510177a39b0e466512dddcc77f4eb46e8c6ff3e51891
           imagePullPolicy: Always
           name: steward
           ports: []
