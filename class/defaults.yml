@@ -18,7 +18,7 @@ parameters:
         tag: 'v0.16.0@sha256:97577a70bbece26940f7510177a39b0e466512dddcc77f4eb46e8c6ff3e51891'
       argocd:
         image: quay.io/argoproj/argocd
-        tag: 'v3.1.16@sha256:6904027de677799c961179cf3a199ea99176683b3d988f068c8fa6720ef74805'
+        tag: 'v3.6.7@sha256:a7a33ec4006a976e962585ba7333777e5c065ba92e7860b4d5f8a91f6e826910'
 
     priority_class: system-cluster-critical
     additional_facts: {}
